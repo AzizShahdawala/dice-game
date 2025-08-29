@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dice-game/static/css/main.db9a85dc.css",
+    "main.js": "/dice-game/static/js/main.e4c336c7.js",
+    "static/js/453.865ab231.chunk.js": "/dice-game/static/js/453.865ab231.chunk.js",
+    "index.html": "/dice-game/index.html",
+    "main.db9a85dc.css.map": "/dice-game/static/css/main.db9a85dc.css.map",
+    "main.e4c336c7.js.map": "/dice-game/static/js/main.e4c336c7.js.map",
+    "453.865ab231.chunk.js.map": "/dice-game/static/js/453.865ab231.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db9a85dc.css",
+    "static/js/main.e4c336c7.js"
+  ]
+}
